@@ -1,0 +1,58 @@
+{
+  "" : {
+    "diagnostics" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyConvertor-master.dia",
+    "emit-module-dependencies" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyConvertor-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyConvertor-master-emit-module.dia",
+    "swift-dependencies" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyConvertor-master.swiftdeps"
+  },
+  "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/CurrencyConvertor/ContentView.swift" : {
+    "const-values" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/CurrencyConvertor/ContentViewModel.swift" : {
+    "const-values" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/ContentViewModel.swiftconstvalues",
+    "dependencies" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/ContentViewModel.d",
+    "diagnostics" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/ContentViewModel.dia",
+    "index-unit-output-path" : "/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/ContentViewModel.o",
+    "llvm-bc" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/ContentViewModel.bc",
+    "object" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/ContentViewModel.o",
+    "swift-dependencies" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/ContentViewModel.swiftdeps",
+    "swiftmodule" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/ContentViewModel~partial.swiftmodule"
+  },
+  "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/CurrencyConvertor/CurrencyChoice.swift" : {
+    "const-values" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyChoice.swiftconstvalues",
+    "dependencies" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyChoice.d",
+    "diagnostics" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyChoice.dia",
+    "index-unit-output-path" : "/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyChoice.o",
+    "llvm-bc" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyChoice.bc",
+    "object" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyChoice.o",
+    "swift-dependencies" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyChoice.swiftdeps",
+    "swiftmodule" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyChoice~partial.swiftmodule"
+  },
+  "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/CurrencyConvertor/CurrencyConvertorApp.swift" : {
+    "const-values" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyConvertorApp.swiftconstvalues",
+    "dependencies" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyConvertorApp.d",
+    "diagnostics" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyConvertorApp.dia",
+    "index-unit-output-path" : "/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyConvertorApp.o",
+    "llvm-bc" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyConvertorApp.bc",
+    "object" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyConvertorApp.o",
+    "swift-dependencies" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyConvertorApp.swiftdeps",
+    "swiftmodule" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/CurrencyConvertorApp~partial.swiftmodule"
+  },
+  "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/Mongsking/Documents/iOSProjects/CurrencyConvertor Starter/build/CurrencyConvertor.build/Debug-iphonesimulator/CurrencyConvertor.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}
